@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek Prasad - F1 AI Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/cb65b0c070.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"
+    ></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">Racer</a></li>
+            <li><a href="#race-track">Race Track Project</a></li>
+            <li><a href="#services">Box Box</a></li>
+            <li><a href="#contact">Pit Stop</a></li>
+            <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div
+          class="header-content"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 3%;
+            flex-wrap: wrap;
+          "
+        >
+          <div class="header-text" style="flex-basis: 50%; min-width: 300px">
+            <h1
+              style="
+                margin-top: 0;
+                font-size: 50px;
+                color: #fff;
+                line-height: 1.2;
+                white-space: nowrap;
+              "
+            >
+              Hi I'm <span style="color: var(--f1-red)">Abhishek Prasad</span>
+            </h1>
+            <p style="margin-top: 15px; font-size: 24px">
+              AI and Machine Learning Engineer <br />
+              From Mumbai
+            </p>
+          </div>
+          <div
+            class="header-model"
+            style="flex-basis: 45%; min-width: 300px; height: 550px"
+          >
+            <model-viewer
+              src="ferrari_f1_2019.glb"
+              alt="3D Ferrari F1 Car"
+              auto-rotate
+              camera-controls
+              rotation-per-second="30deg"
+              style="width: 100%; height: 100%; background-color: transparent"
+              interaction-prompt="none"
+              shadow-intensity="1"
+            >
+            </model-viewer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-----------About---------->
+    <div id="about">
+      <div class="container hidden">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/photo3.png" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title"><span>Racer</span></h1>
+            <p>
+              "Computer Application Student with extensive training and
+              well-versed with different technologies. Skilled in developing
+              different types of models using Machine Learning and Deep Learning
+              algorithms. Adept at working with large datasets and extracting
+              meaningful insights to drive business decisions. Identifying and
+              implementing innovative solutions to complex problems, and works
+              on the different aspects of data science. Based on the accuracy of
+              the models, selects the best models for deployment and further use
+              for the organization. Neural Networks, Computer vision, and
+              natural language processing are some of the key areas of
+              expertise."
+            </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('Education')">
+                Education
+              </p>
+              <p class="tab-links" onclick="opentab('Expertise')">Expertise</p>
+              <p class="tab-links" onclick="opentab('Experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('Achievements')">
+                Achievements
+              </p>
+            </div>
+            <div class="tab-contents active-tab" id="Education">
+              <ul>
+                <li>
+                  <span
+                    >Jaipur Engineering College and Research Center (2024 -
+                    2026)</span
+                  ><br />Master's in Computer Application
+                </li>
+                <li>
+                  <span>Imarticus Learning Institute (2024)</span><br />Post
+                  Graduation Course in Data Analytics and Data Science
+                </li>
+                <li>
+                  <span>Mumbai University (2021 - 2023)</span><br />Bachelor in
+                  Science Information Technology
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="Expertise">
+              <ul>
+                <li><span>Python</span><br />Programming language</li>
+                <li><span>SQL</span><br />Database management</li>
+                <li>
+                  <span>Machine Learning</span><br />Building and developing
+                  models
+                </li>
+                <li>
+                  <span>Deep Learning</span><br />Building and inovating the
+                  live models
+                </li>
+                <li>
+                  <span>Neural Networks</span><br />Designing and implementing
+                  neural architectures
+                </li>
+                <li>
+                  <span>Time-series</span><br />For forecasting and prediction
+                </li>
+                <li>
+                  <span>Computer Vision</span><br />Image processing and
+                  analysis
+                </li>
+                <li>
+                  <span>Natural Language Processing</span><br />Text analysis
+                  and generation
+                </li>
+                <li>
+                  <span>Large Language Models (LLM)</span><br />Fine-tuning and
+                  deploying LLMs for custom use cases
+                </li>
+                <li>
+                  <span>RAG (Retrieval-Augmented Generation)</span
+                  ><br />Building intelligent Q&A systems with vector databases
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="Experience">
+              <ul>
+                <li>
+                  <span>Raymond Ltd.</span><br />
+                  Data Science & AI Intern &mdash; Worked on building and
+                  deploying ML models, data analysis pipelines, and business
+                  intelligence dashboards using Python and Power BI.
+                </li>
+                <li>
+                  <span>Kvon Tech</span><br />
+                  Machine Learning Engineer Intern &mdash; Developed and
+                  optimized deep learning models for computer vision tasks,
+                  including object detection and image classification using YOLO
+                  and TensorFlow.
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="Achievements">
+              <ul>
+                <li>
+                  <span>🏆 3rd Rank — Academic Excellence</span><br />
+                  Secured 3rd rank in academics, recognizing outstanding
+                  performance and dedication to studies in the field of Computer
+                  Applications and Data Science.
+                </li>
+                <li>
+                  <span>🥇 1st Place — Inter-College Sports Competition</span
+                  ><br />
+                  Won 1st place at the Inter-College Sports Competition,
+                  demonstrating teamwork, discipline, and competitive spirit
+                  beyond academics.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!---------photo gallery------------>
+    <div id="gallery">
+      <div class="container hidden">
+        <div class="gallery-grid">
+          <!-- Column 1: Top small + Bottom small -->
+          <div class="gallery-col">
+            <div class="gallery-item">
+              <span class="gallery-label">MIAMI, 2024</span>
+              <img src="images/download (1).jpeg" alt="Gallery 1" />
+            </div>
+            <div class="gallery-item" style="margin-top: 40px">
+              <span class="gallery-label">NETHERLANDS, 2024</span>
+              <img src="images/F1 car.jpeg" alt="Gallery 3" />
+            </div>
+            <div class="gallery-item" style="margin-top: 40px">
+              <span class="gallery-label">ABHISHEK</span>
+              <img src="images/Abhishek jacket.png" alt="Abhishek Jacket" />
+            </div>
+          </div>
+
+          <!-- Column 2-3: Center quote + Large center image -->
+          <div class="gallery-col gallery-center-col">
+            <div class="gallery-quote-block">
+              <p class="gallery-quote">
+                It doesn't matter where<br />you start, it's how you<br /><span
+                  class="quote-yellow"
+                  >progress</span
+                >
+                from there.
+              </p>
+              <div class="gallery-sig">Abhishek Prasad</div>
+            </div>
+            <div class="gallery-item gallery-big">
+              <span class="gallery-label">MIAMI, 2024</span>
+              <img src="images/shamp.png" alt="Gallery Big" />
+            </div>
+          </div>
+
+          <!-- Column 4: Top small + Bottom small -->
+          <div class="gallery-col">
+            <div class="gallery-item">
+              <span class="gallery-label">US GP, 2024</span>
+              <img src="images/download (2).jpeg" alt="Gallery 2" />
+            </div>
+            <div class="gallery-item" style="margin-top: 40px">
+              <span class="gallery-label">ABU DHABI GP, 2024</span>
+              <img src="images/download (3).jpeg" alt="Gallery 4" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!---------race track------------>
+    <div id="race-track">
+      <h1
+        class="sub-title hidden"
+        style="text-align: center; margin-bottom: 30px"
+      >
+        Race Track <span>Project</span>
+      </h1>
+
+      <div class="track-map-container hidden">
+        <img
+          src="images/Race track.png"
+          alt="Race Track Projects"
+          class="track-map-img"
+        />
+
+        <!-- Hotspot 1 -->
+        <div class="hotspot" style="top: 32%; left: 23%">
+          <div class="hotspot-marker">1</div>
+          <div class="hotspot-tooltip">
+            <h3>🤖 Raymond AI Assistant</h3>
+            <p>
+              Built an intelligent AI-powered HR assistant for Raymond Ltd.
+              using LLM and RAG techniques to answer employee queries, retrieve
+              HR policies, and automate repetitive tasks using natural language.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hotspot 2 -->
+        <div class="hotspot" style="top: 38%; left: 54%">
+          <div class="hotspot-marker">2</div>
+          <div class="hotspot-tooltip">
+            <h3>🎯 Object Detection</h3>
+            <p>
+              Developed a real-time object detection system using YOLO and deep
+              learning to accurately identify and classify objects from live
+              video streams with high precision and speed.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hotspot 3 -->
+        <div class="hotspot" style="top: 70%; left: 38%">
+          <div class="hotspot-marker">3</div>
+          <div class="hotspot-tooltip tooltip-top">
+            <h3>👤 Face Recognition System</h3>
+            <p>
+              Engineered a face recognition pipeline using CNN and OpenCV
+              capable of identifying individuals from images and video with high
+              accuracy, suitable for security and attendance applications.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hotspot 4 -->
+        <div class="hotspot" style="top: 55%; left: 72%">
+          <div class="hotspot-marker">4</div>
+          <div class="hotspot-tooltip">
+            <h3>💰 Richest Person Prediction</h3>
+            <p>
+              Created a machine learning model to predict and rank high
+              net-worth individuals based on financial indicators, market
+              trends, and economic datasets using regression and ensemble
+              techniques.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!---------services------------>
+    <div id="services">
+      <video autoplay loop muted playsinline class="bg-video">
+        <source src="images/binary.mp4" type="video/mp4" />
+      </video>
+      <div class="container hidden" style="position: relative; z-index: 2">
+        <h1 class="sub-title">Box Box <span>Service</span></h1>
+        <div class="services-list">
+          <div class="service-dl">
+            <i class="fa-solid fa-microchip"></i>
+            <h2>Deep Learning</h2>
+            <p>
+              Building and deploying deep learning models for various
+              applications including image recognition, natural language
+              processing, and more.
+            </p>
+          </div>
+          <div class="service-ml">
+            <i class="fa-solid fa-code-branch"></i>
+            <h2>Machine Learning</h2>
+            <p>
+              Devolping and implementing machine learning algorithms to solve
+              complex problems and imporve the business processes.
+            </p>
+          </div>
+          <div class="service-rag">
+            <i class="fa-solid fa-robot"></i>
+            <h2>RAG & LLM</h2>
+            <p>
+              Building advanced AI assistants and applications using
+              Retrieval-Augmented Generation and Large Language Models for
+              intelligent data querying and text generation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!----------contacnt---------->
+    <!---------- contact ---------->
+    <div
+      id="contact"
+      style="
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        background: #0a0a0a;
+      "
+    >
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        class="bg-video"
+        style="
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 100vw;
+          height: 100%;
+          min-height: 100%;
+          object-fit: cover;
+          transform: translate(-50%, -50%);
+          z-index: 0;
+          opacity: 0.35;
+        "
+      >
+        <source src="images/pitstop.mp4" type="video/mp4" />
+      </video>
+      <div class="container hidden" style="position: relative; z-index: 2">
+        <div class="row">
+          <!-- LEFT SIDE -->
+          <div class="contact-left">
+            <h1 class="sub-title">Pit <span>Stop</span></h1>
+
+            <p>
+              <i class="fa-solid fa-paper-plane"></i>
+              abhishekprasad3345@gmail.com
+            </p>
+            <p><i class="fa-solid fa-phone"></i> +91-9326362671</p>
+
+            <div class="social-icons">
+              <a href="https://github.com" target="_blank"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a href="https://linkedin.com" target="_blank"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a href="https://instagram.com" target="_blank"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="https://wa.me/919326362671" target="_blank"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+            </div>
+            <a
+              href="Abhishek Prasad Resume update.pdf"
+              download="Abhishek Prasad Resume.pdf"
+              class="btn btn2"
+              >Download CV</a
+            >
+          </div>
+
+          <!-- RIGHT SIDE -->
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbwa0PudnNBfZQNe7CYOGWREiaEBpnHPDyY4vss8ttSCuAzv_WaUNCRZL-7uekNrXXmJUg/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => response.text())
+          .then(() => {
+            msg.innerHTML = "Message sent successfully";
+            setTimeout(() => (msg.innerHTML = ""), 5000);
+            form.reset();
+          })
+          .catch((err) => {
+            console.error(err);
+            msg.innerHTML = "Error sending message";
+          });
+      });
+    </script>
+    <script>
+      // Scroll Animation Logic for General Elements
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+          } else {
+            // Optional: remove show to reverse animation for all sections when scrolled out
+            // entry.target.classList.remove("show");
+          }
+        });
+      });
+      const hiddenElements = document.querySelectorAll(".hidden");
+      hiddenElements.forEach((el) => {
+        // Exclude about section from standard observer since we'll use custom scroll logic
+        if (!el.closest("#about")) {
+          observer.observe(el);
+        }
+      });
+
+      // Custom Scroll-Linked Animation for About Section
+      window.addEventListener("scroll", () => {
+        const aboutSection = document.getElementById("about");
+        const aboutContainer = aboutSection.querySelector(".container");
+
+        if (!aboutContainer) return;
+
+        const rect = aboutSection.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+
+        // When top of section enters bottom of viewport
+        if (rect.top < windowHeight && rect.bottom > 0) {
+          // Calculate progress: 0 when just entering, 1 when at middle of screen
+          let progress = (windowHeight - rect.top) / (windowHeight / 1.5);
+
+          // Clamp progress between 0 and 1
+          progress = Math.max(0, Math.min(1, progress));
+
+          // Map progress to translate (right to left) and opacity
+          const translateX = 300 * (1 - progress); // Starts 300px to the right
+          const opacity = progress;
+
+          aboutContainer.style.transform = `translateX(${translateX}px)`;
+          aboutContainer.style.opacity = opacity;
+          // Remove CSS transition so it updates instantly with scroll
+          aboutContainer.style.transition = "none";
+        }
+      });
+    </script>
+    <script>
+      // Python Backend Connection Script
+      const mlForm = document.getElementById("ml-form");
+      const modelResult = document.getElementById("model-result");
+      const modelOutput = document.getElementById("model-output");
+
+      mlForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const inputData = document.getElementById("model-input").value;
+
+        modelResult.style.display = "block";
+        modelOutput.innerHTML =
+          "Processing data in Python... <i class='fa-solid fa-spinner fa-spin'></i>";
+
+        try {
+          const response = await fetch("/api/predict", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ input: inputData }),
+          });
+          const data = await response.json();
+          if (data.status === "success") {
+            modelOutput.innerHTML = `
+              <strong>Message:</strong> ${data.message} <br>
+              <strong>Prediction:</strong> ${data.prediction} <br>
+              <strong>Data Sent:</strong> ${JSON.stringify(data.received_data)}
+            `;
+          } else {
+            modelOutput.innerHTML = `<span style="color:red;">Error: ${data.message}</span>`;
+          }
+        } catch (err) {
+          console.error(err);
+          modelOutput.innerHTML = `<span style="color:red;">Connection failed. Is the Python backend running on port 5000?</span>`;
+        }
+      });
+    </script>
+  </body>
+</html>
